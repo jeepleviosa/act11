@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Box styling */
+.forloop {
+    border: 2px solid #333;
+    padding: 15px;
+    border-radius: 10px;
+    width: 300px;
+    position: relative;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 5px;
+    margin: 5px 0;
+}
+
+/* Buttons */
+button {
+    padding: 8px 12px;
+    margin: 5px;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.2s ease;
+}
+
+/* ---- CURSOR AVOID EFFECT ---- */
+/* When hovering a button, it jumps slightly */
+button:hover {
+    transform: translate(calc(var(--x, 0px)), calc(var(--y, 0px)));
+}
+
+/* Make each button “randomly escape” slightly */
+button:hover {
+    animation: dodge 0.3s infinite alternate;
+}
+
+@keyframes dodge {
+    0% {
+        transform: translate(5px, -3px);
+    }
+    50% {
+        transform: translate(-5px, 3px);
+    }
+    100% {
+        transform: translate(3px, 5px);
+    }
+}
